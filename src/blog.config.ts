@@ -93,6 +93,12 @@ const links = [
     avatar: "https://avatar.farewe1ll.top",
     desc: "撥雪尋春，燒燈續晝。",
   },
+  {
+    name: "小夕的猫窝",
+    url: "https://amiartisan.com/",
+    avatar: "https://amiartisan.com/avatar.jpeg",
+    desc: "一只猫娘（？）的可爱小窝",
+  },
 ];
 export {
   authorUrl,
